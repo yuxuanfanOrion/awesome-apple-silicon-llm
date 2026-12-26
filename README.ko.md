@@ -5,7 +5,7 @@
   <p>
     <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
     <img src="https://img.shields.io/badge/platform-Apple%20Silicon-black?logo=apple" alt="Apple Silicon">
-    <img src="https://img.shields.io/badge/entries-114-blue" alt="114 entries">
+    <img src="https://img.shields.io/badge/entries-115-blue" alt="115 entries">
     <img src="https://img.shields.io/badge/links%20checked-2026--10--07-green" alt="Links checked 2026-10-07">
     <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC0%201.0-lightgrey" alt="CC0 1.0"></a>
     <a href="https://github.com/yuxuanfanOrion/awesome-apple-silicon-llm/stargazers"><img src="https://img.shields.io/github/stars/yuxuanfanOrion/awesome-apple-silicon-llm?style=social" alt="GitHub stars"></a>
@@ -72,6 +72,7 @@
 4. [philipturner/metal-benchmarks](https://github.com/philipturner/metal-benchmarks): M1/M2 GPU 마이크로아키텍처 실측 자료입니다. ALU 지연 시간, 캐시 크기, 파이프라인을 AMD, Nvidia와 비교합니다. Apple GPU 병목을 분석할 때 가장 먼저 볼 자료입니다.
 5. [hollance/neural-engine](https://github.com/hollance/neural-engine): ANE가 무엇인지, 어떤 레이어를 지원하는지, 모델이 왜 GPU나 CPU로 되돌아가는지 정리한 커뮤니티 노트입니다.
 6. [PyTorch MPS 백엔드 노트](https://docs.pytorch.org/docs/stable/notes/mps.html): PyTorch의 Metal 백엔드가 무엇을 지원하는지 정리한 문서입니다. PyTorch로 충분한지, MLX로 이식해야 하는지 판단할 때 유용합니다.
+7. [rishixgamer/slipstream-mac](https://github.com/rishixgamer/slipstream-mac): 전체 컨텍스트 길이만큼 FP16 KV 캐시를 할당한다고 가정하고, Mac에서 지원 대상 Qwen2 또는 Llama GGUF 모델을 실행할 때 컨텍스트 길이에 따라 필요한 통합 메모리를 추정합니다.
 
 <div align="right"><a href="#목차">맨 위로</a></div>
 
