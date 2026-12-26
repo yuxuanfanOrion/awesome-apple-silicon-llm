@@ -5,7 +5,7 @@
   <p>
     <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
     <img src="https://img.shields.io/badge/platform-Apple%20Silicon-black?logo=apple" alt="Apple Silicon">
-    <img src="https://img.shields.io/badge/entries-114-blue" alt="114 entries">
+    <img src="https://img.shields.io/badge/entries-115-blue" alt="115 entries">
     <img src="https://img.shields.io/badge/links%20checked-2026--10--07-green" alt="Links checked 2026-10-07">
     <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC0%201.0-lightgrey" alt="CC0 1.0"></a>
     <a href="https://github.com/yuxuanfanOrion/awesome-apple-silicon-llm/stargazers"><img src="https://img.shields.io/github/stars/yuxuanfanOrion/awesome-apple-silicon-llm?style=social" alt="GitHub stars"></a>
@@ -72,6 +72,7 @@
 4. [philipturner/metal-benchmarks](https://github.com/philipturner/metal-benchmarks)：实测的 M1/M2 GPU 微架构：ALU 延迟、缓存大小、流水线，并和 AMD、Nvidia 对比。分析 Apple GPU 瓶颈时最值得看的单一资料。
 5. [hollance/neural-engine](https://github.com/hollance/neural-engine)：社区整理的 ANE 笔记：它是什么，支持哪些层，模型为什么会退回 GPU 或 CPU。
 6. [PyTorch MPS 后端说明](https://docs.pytorch.org/docs/stable/notes/mps.html)：PyTorch 的 Metal 后端支持什么；判断 PyTorch 够不够用、要不要移植到 MLX 时有用。
+7. [rishixgamer/slipstream-mac](https://github.com/rishixgamer/slipstream-mac)：按整个上下文窗口预留 FP16 KV 缓存，估算在 Mac 上运行受支持的 Qwen2 或 Llama GGUF 模型时，不同上下文长度需要多少统一内存。
 
 <div align="right"><a href="#目录">回到顶部</a></div>
 

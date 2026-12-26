@@ -5,7 +5,7 @@
   <p>
     <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
     <img src="https://img.shields.io/badge/platform-Apple%20Silicon-black?logo=apple" alt="Apple Silicon">
-    <img src="https://img.shields.io/badge/entries-114-blue" alt="114 entries">
+    <img src="https://img.shields.io/badge/entries-115-blue" alt="115 entries">
     <img src="https://img.shields.io/badge/links%20checked-2026--10--07-green" alt="Links checked 2026-10-07">
     <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC0%201.0-lightgrey" alt="CC0 1.0"></a>
     <a href="https://github.com/yuxuanfanOrion/awesome-apple-silicon-llm/stargazers"><img src="https://img.shields.io/github/stars/yuxuanfanOrion/awesome-apple-silicon-llm?style=social" alt="GitHub stars"></a>
@@ -72,6 +72,7 @@ This list is about the inference stack itself: how weights move through unified 
 4. [philipturner/metal-benchmarks](https://github.com/philipturner/metal-benchmarks): Measured M1/M2 GPU microarchitecture: ALU latencies, cache sizes, pipelines, with comparisons to AMD and Nvidia. The best single source for reasoning about Apple GPU bottlenecks.
 5. [hollance/neural-engine](https://github.com/hollance/neural-engine): Community notes on what the ANE is, which layers it supports and why a model falls back to GPU or CPU.
 6. [PyTorch MPS backend notes](https://docs.pytorch.org/docs/stable/notes/mps.html): What the PyTorch Metal backend supports; useful when deciding whether PyTorch is enough or a port to MLX is needed.
+7. [rishixgamer/slipstream-mac](https://github.com/rishixgamer/slipstream-mac): Estimates how much unified memory a supported Qwen2 or Llama GGUF needs on a Mac at different context lengths, assuming an FP16 KV cache for the full context window.
 
 <div align="right"><a href="#contents">back to top</a></div>
 
