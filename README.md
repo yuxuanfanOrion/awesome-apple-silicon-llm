@@ -5,7 +5,7 @@
   <p>
     <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
     <img src="https://img.shields.io/badge/platform-Apple%20Silicon-black?logo=apple" alt="Apple Silicon">
-    <img src="https://img.shields.io/badge/entries-114-blue" alt="114 entries">
+    <img src="https://img.shields.io/badge/entries-115-blue" alt="115 entries">
     <img src="https://img.shields.io/badge/links%20checked-2026--10--07-green" alt="Links checked 2026-10-07">
     <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC0%201.0-lightgrey" alt="CC0 1.0"></a>
     <a href="https://github.com/yuxuanfanOrion/awesome-apple-silicon-llm/stargazers"><img src="https://img.shields.io/github/stars/yuxuanfanOrion/awesome-apple-silicon-llm?style=social" alt="GitHub stars"></a>
@@ -203,6 +203,7 @@ This list is about the inference stack itself: how weights move through unified 
 2. [senstella/parakeet-mlx](https://github.com/senstella/parakeet-mlx): Nvidia's Parakeet speech-recognition models ported to MLX.
 3. [lucasnewman/f5-tts-mlx](https://github.com/lucasnewman/f5-tts-mlx): F5-TTS text-to-speech implemented in MLX.
 4. [riccardomusmeci/mlx-image](https://github.com/riccardomusmeci/mlx-image): Image classification and embedding models for MLX.
+5. [maralski/drama-studio](https://github.com/maralski/drama-studio): Runs Ming and Drama 3 text-to-speech locally on the Apple silicon GPU using Swift and Metal.
 
 <div align="right"><a href="#contents">back to top</a></div>
 
