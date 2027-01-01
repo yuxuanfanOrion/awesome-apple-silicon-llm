@@ -5,7 +5,7 @@
   <p>
     <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
     <img src="https://img.shields.io/badge/platform-Apple%20Silicon-black?logo=apple" alt="Apple Silicon">
-    <img src="https://img.shields.io/badge/entries-114-blue" alt="114 entries">
+    <img src="https://img.shields.io/badge/entries-115-blue" alt="115 entries">
     <img src="https://img.shields.io/badge/links%20checked-2026--10--07-green" alt="Links checked 2026-10-07">
     <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC0%201.0-lightgrey" alt="CC0 1.0"></a>
     <a href="https://github.com/yuxuanfanOrion/awesome-apple-silicon-llm/stargazers"><img src="https://img.shields.io/github/stars/yuxuanfanOrion/awesome-apple-silicon-llm?style=social" alt="GitHub stars"></a>
@@ -203,6 +203,7 @@
 2. [senstella/parakeet-mlx](https://github.com/senstella/parakeet-mlx): Nvidia의 Parakeet 음성 인식 모델을 MLX로 옮겼습니다.
 3. [lucasnewman/f5-tts-mlx](https://github.com/lucasnewman/f5-tts-mlx): MLX로 구현한 F5-TTS 음성 합성입니다.
 4. [riccardomusmeci/mlx-image](https://github.com/riccardomusmeci/mlx-image): MLX용 이미지 분류, 임베딩 모델입니다.
+5. [maralski/drama-studio](https://github.com/maralski/drama-studio): Swift와 Metal을 사용해 Apple Silicon GPU에서 Ming과 Drama 3 음성 합성 모델을 로컬로 실행합니다.
 
 <div align="right"><a href="#목차">맨 위로</a></div>
 

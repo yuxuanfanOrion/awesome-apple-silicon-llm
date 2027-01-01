@@ -5,7 +5,7 @@
   <p>
     <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
     <img src="https://img.shields.io/badge/platform-Apple%20Silicon-black?logo=apple" alt="Apple Silicon">
-    <img src="https://img.shields.io/badge/entries-114-blue" alt="114 entries">
+    <img src="https://img.shields.io/badge/entries-115-blue" alt="115 entries">
     <img src="https://img.shields.io/badge/links%20checked-2026--10--07-green" alt="Links checked 2026-10-07">
     <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC0%201.0-lightgrey" alt="CC0 1.0"></a>
     <a href="https://github.com/yuxuanfanOrion/awesome-apple-silicon-llm/stargazers"><img src="https://img.shields.io/github/stars/yuxuanfanOrion/awesome-apple-silicon-llm?style=social" alt="GitHub stars"></a>
@@ -203,6 +203,7 @@
 2. [senstella/parakeet-mlx](https://github.com/senstella/parakeet-mlx)：移植到 MLX 的 Nvidia Parakeet 语音识别模型。
 3. [lucasnewman/f5-tts-mlx](https://github.com/lucasnewman/f5-tts-mlx)：用 MLX 实现的 F5-TTS 语音合成。
 4. [riccardomusmeci/mlx-image](https://github.com/riccardomusmeci/mlx-image)：MLX 上的图像分类和 embedding 模型。
+5. [maralski/drama-studio](https://github.com/maralski/drama-studio)：使用 Swift 和 Metal 在 Apple 芯片的 GPU 上本地运行 Ming 和 Drama 3 语音合成模型。
 
 <div align="right"><a href="#目录">回到顶部</a></div>
 
